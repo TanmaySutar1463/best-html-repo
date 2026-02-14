@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Do you love me?</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background-color:#e6cfcf;
+    font-family: Arial, sans-serif;
+}
+
+.container{
+    text-align:center;
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    width:320px;
+    position:relative;
+}
+
+.teddy{
+    width:150px;
+}
+
+button{
+    padding:8px 18px;
+    margin:5px;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+#yes{
+    background:#ff6b81;
+    color:white;
+}
+
+#no{
+    background:#ccc;
+}
+
+footer{
+    display:none;
+    margin-top:15px;
+    font-size:13px;
+  /*  font-family: 'Great Vibes', cursive;*/
+  font-family: 'Pacifico', cursive;
+
+
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- SAME TEDDY IMAGE EMBEDDED -->
+<img class="teddy"
+src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAA..." 
+alt="teddy">
+
+<h2>Hey Will you My Valentine?</h2>
+
+<button id="yes">Yes</button>
+<button id="no">No</button>
+
+<footer id="message">
+I may not say it every day,<br>
+but you are the reason behind my smile, my strength, and my peace.<br>
+You are not just my love, you are my safe place.<br>
+Happy Valentine’s Day ❤️<br>
+i love you chindu
+</footer>
+
+</div>
+
+<script>
+yes.onclick = () => message.style.display = "block";
+
+no.onmouseover = function(){
+this.style.position="absolute";
+this.style.left=Math.random()*200+"px";
+this.style.top=Math.random()*200+"px";
+}
+</script>
+
+</body>
+</html>
